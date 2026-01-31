@@ -17,7 +17,7 @@ export default function About() {
       </p>
       <p>
         It demonstrates CRUD operations, frontend-backend communication, and
-        database integration all in a beginner-friendly way.
+        database integration—all in a beginner-friendly way.
       </p>
     </div>
   );
